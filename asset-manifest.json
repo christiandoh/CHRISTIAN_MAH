@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/CHRISTIAN_MAH/static/css/main.a1e1c6b2.css",
+    "main.js": "/CHRISTIAN_MAH/static/js/main.a7b3342e.js",
+    "index.html": "/CHRISTIAN_MAH/index.html",
+    "main.a1e1c6b2.css.map": "/CHRISTIAN_MAH/static/css/main.a1e1c6b2.css.map",
+    "main.a7b3342e.js.map": "/CHRISTIAN_MAH/static/js/main.a7b3342e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a1e1c6b2.css",
+    "static/js/main.a7b3342e.js"
+  ]
+}
